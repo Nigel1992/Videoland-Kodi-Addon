@@ -166,31 +166,7 @@ scripts/run-addon-check-local.sh --branch omega
 
 ## 💖 Support the Project
 
-All donations go towards your chosen charity. You can pick any charity you'd like, and 5% is retained due to Ko-Fi fees. As a thank you, your name will be listed as a supporter/donor in a GitHub project. Feel free to email me at thedjskywalker@gmail.com for proof! :)
+I build this project in my free time and don't need donations for myself. If you'd like to give something back, I'd kindly ask you to donate to a charity of your choice instead — they need it far more than I do. If you still prefer to support me directly in private, thank you so much; it's genuinely appreciated.
 
 [![Ko-Fi](https://img.shields.io/badge/Ko--Fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nigel1992)
 [![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/donate/?hosted_button_id=KYV9ARF99ZSCE)
-
----
-
-## 🤝 Contributing
-
-Pull requests, bug reports, and feature suggestions are welcome. Open an issue or pull request in this repository.
-
----
-
-## 📄 License
-
-Creative Commons Attribution-NonCommercial 4.0 International. See [LICENSE](LICENSE).
-
----
-
-## ⚠️ Disclaimer
-
-This project is not affiliated with or endorsed by Videoland. Use at your own risk. For personal, non-commercial use only.
-
-### Playback history source
-
-Settings → Playback history → Save and resume using selects Videoland cloud (default) or This Kodi device only. Cloud mode uses Videoland resume prompts and hides Kodi resume/watched marks; saving to Videoland is a separate switch. Local mode leaves resume and watched status to Kodi, ignores cloud bookmarks and their duration, hides cloud Continue Watching, and pauses cloud writes/retries. Kodi's normal resume thresholds and watched rules apply. Local history is tied to the Kodi profile and shared between Videoland profiles on the device. Switching sources does not migrate or erase history. Pending cloud saves may resume after switching back with cloud saving enabled.
-
-Right-click a film, programme or episode and choose **Others also watch / Anderen kijken ook** to browse Videoland’s related titles. This works with either playback history source.
